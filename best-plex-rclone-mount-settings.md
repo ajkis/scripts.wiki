@@ -33,7 +33,7 @@ With this changes the DB pages will be put into RAM to improve performance.
 To change it follow this procedure (terminal):    
 `1. apt update && apt install sqlite`    
 `2. sudo service plexmediaserver stop`    
-`3. sqlite3 -header -line "/var/lib/plexmediaserver/Library/Application Support/Plex Media Server/Plug-in Support/Databases/com.plexapp.plugins.library.db" "PRAGMA default_cache_size = 10000000"`    
+`3. sqlite3 -header -line "/var/lib/plexmediaserver/Library/Application Support/Plex Media Server/Plug-in Support/Databases/com.plexapp.plugins.library.db" "PRAGMA default_cache_size = 1000000"`    
 `4. sudo service plexmediaserver start `    
 Note: The default cache size depends how big your library is, but default sqlite page size is 2000.( 1 million pages in cache would take around 1.5GB of ram)     
 You can check your current page count with:    
