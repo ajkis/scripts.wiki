@@ -24,7 +24,7 @@ Note: buffer-size is per file requested eg 10 streams will eat 10GB of your ram 
 **Plex Server Transcoder settings **    
 `Segmented transcoder timeout: 120`    
 `Transcoder temporary directory: /dev/shm`    
-`Transcoder default throttle buffer: 1800`    
+`Transcoder default throttle buffer: 600`    
 Note: /dev/shm is 50% of your server ram and we want to avoid HDD I/O's. Last time i tested 15 concurrent transcoding sessions took 12GB of ram, but it depends of source media and Transcoder quality setting.    
     
 **Plex Database Optimization**    
