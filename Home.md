@@ -1,1 +1,1 @@
-Welcome to the scripts wiki!
+https://github.com/ajkis/scripts/wiki/best-plex-rclone-mount-settings    
