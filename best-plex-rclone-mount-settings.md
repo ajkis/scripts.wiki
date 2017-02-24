@@ -14,6 +14,7 @@ Thanks to all contributors for their participation and testing.
        `-v \`    
        `--log-file=/path to/logfile.log \`    
        `$REMOTE: $MOUNTPOINT &`    
+Note: buffer-size is per file requested eg 10 streams will eat 10GB of your ram so set it accordingly. The bigger buffer just means users will be able to seek a bit further without buffering. ( The default rclone buffer is 16M )    
     
 **unionfs mount settings ( if you use it )**    
 `unionfs-fuse \`    
