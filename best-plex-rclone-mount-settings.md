@@ -21,12 +21,16 @@ Note: buffer-size is per file requested eg 10 streams will eat 10GB of your ram 
         `-o cow,allow_other,direct_io,auto_cache,sync_read \`    
 	`/path to/local=RW:/path to/remote-mount=RO $UNIONFS-MOUNT-POINT`     
     
-**Plex Server Transcoder settings **    
+**Plex Server Transcoder settings**    
 `Segmented transcoder timeout: 120`    
 `Transcoder temporary directory: /dev/shm`    
 `Transcoder default throttle buffer: 600`    
 Note: /dev/shm is 50% of your server ram and we want to avoid HDD I/O's. Last time i tested 15 concurrent transcoding sessions took 12GB of ram, but it depends of source media and Transcoder quality setting.    
     
+**Plex Server Library Settings**    
+Empty Trash automatically after every scan: Disable 
+In case you have any kind of problems with your mount eg it gets disconnected Plex will delete all meta data and movie info essentially you will start from scratch if you leave this enabled. 
+     
 **Plex Database Optimization**    
 If you have big library (and especially if plex.db is not on SSD) its worth expanding default cache size in plex database. 
 With this changes the DB pages will be put into RAM to improve performance.    
