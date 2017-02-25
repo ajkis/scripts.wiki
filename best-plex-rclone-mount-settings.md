@@ -28,7 +28,7 @@ unionfs mount settings ( if you use it )
 Note: /dev/shm is 50% of your server ram and we want to avoid HDD I/O's. Last time i tested 15 concurrent transcoding sessions took 12GB of ram, but it depends of source media, Transcoder default throttle buffer  and Transcoder quality setting.    
     
 # Plex Server Library Settings    
-Empty Trash automatically after every scan: Disable 
+**Empty Trash automatically after every scan: Disable** 
 In case you have any kind of problems with your mount eg it gets disconnected Plex will delete all meta data and movie info essentially you will start from scratch if you leave this enabled. 
      
 # Plex Database Optimization    
