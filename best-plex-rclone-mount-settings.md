@@ -4,7 +4,7 @@ Rclone version rclone v1.35-129+
 This is the summery of original topic I made on rclone forum: https://forum.rclone.org/t/best-mount-settings-for-streaming-plex/     
 Thanks to all contributors for their participation and testing.     
 
-**rclone mount settings **    
+# rclone mount settings        
 `rclone mount \`    
        `--read-only \`    
        `--allow-other \`    
