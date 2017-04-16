@@ -9,7 +9,9 @@ This is the summery of original topic I made on rclone forum: https://forum.rclo
        `--allow-other \`    
        `--acd-templink-threshold 0 \`    
        `--stats 1s \`    
-       `--buffer-size 1G \`    
+       `--buffer-size 1G \`
+       `--timeout 5s \`
+       `--contimeout 5s \`
        `-v \`    
        `--log-file=/path to/logfile.log \`    
        `$REMOTE: $MOUNTPOINT &`    
